@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy-Little-Hearts – Montessori Emotions Guide</title>
+    <link rel="icon" href="https://loupaai.lovable.app/loupa-favicon.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E2D7C9',
+                        secondary: '#856A47',
+                        headingText: '#864E41',
+                        bodyText: '#F7F3EF',
+                    },
+                    fontFamily: {
+                        heading: ['"Inter"', 'sans-serif'],
+                        body: ['"Inter"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @font-face {
+            font-family: 'Almine Bold';
+            src: local('Inter');
+            font-weight: 700;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFFFF;
+        }
+        .accordion-answer {
+            max-height: 0px;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .accordion-chevron {
+            transition: transform 0.3s ease;
+        }
+        .accordion-chevron.rotated {
+            transform: rotate(90deg);
+        }
+        .testimonial-track {
+            transition: transform 0.4s ease;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- SECTION 1: Featured Product -->
+    <section class="w-full" style="background-color: #F7F3EF;">
+        <div class="max-w-[1280px] mx-auto px-6 py-12 lg:px-16 lg:py-16">
+            <div class="flex flex-col lg:flex-row gap-10 lg:gap-14 items-stretch">
+                <!-- Left Column - Product Image -->
+                <div class="lg:w-[45%] flex-shrink-0">
+                    <div class="relative rounded-2xl overflow-hidden h-full min-h-[400px] lg:min-h-[600px]" style="background-color: #FAF6F1;">
+                        <!-- Badge -->
+                        <div class="absolute top-4 left-4 z-10">
+                            <span class="inline-block px-4 py-1.5 border-2 rounded-full text-xs uppercase tracking-wider font-semibold" style="border-color: #856A47; color: #864E41;">BESTSELLER</span>
+                        </div>
+                        <!-- Promo Circle -->
+                        <div class="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-[120px] h-[120px] lg:w-[130px] lg:h-[130px] rounded-full flex flex-col items-center justify-center text-white" style="background-color: #856A47;">
+                            <span class="text-sm font-normal">Spare</span>
+                            <span class="text-2xl font-bold font-serif">29%</span>
+                        </div>
+                        <img src="https://nyrslifytgbluamxpqzq.supabase.co/storage/v1/object/public/website-images/happy-little-hearts/product-image_1777838054571.png" alt="Happy-Little-Hearts Montessori Emotions Guide" class="w-full h-full object-cover absolute inset-0">
+                    </div>
+                </div>
+
+                <!-- Right Column - Product Info -->
+                <div class="lg:w-[55%] flex flex-col justify-center">
+                    <!-- Rating -->
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <div class="flex gap-0.5">
+                            <svg class="w-5 h-5" fill="#D97706" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-5 h-5" fill="#D97706" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-5 h-5" fill="#D97706" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-5 h-5" fill="#D97706" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-5 h-5" fill="#D97706" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <span class="text-sm" style="color: #374151;">4.9 / 5</span>
+                        <span style="color: #D97706;">•</span>
+                        <span class="text-sm" style="color: #374151;">+1.200 glückliche Mamas vertrauen uns</span>
+                    </div>
+
+                    <!-- Title -->
+                    <h1 class="text-2xl lg:text-[32px] font-bold leading-tight mt-3" style="color: #864E41; font-family: 'Inter', sans-serif;">
+                        Der Montessori Emotions Guide von Happy Little Hearts
+                    </h1>
+
+                    <!-- Price -->
+                    <div class="mt-3 flex items-center gap-3">
+                        <span class="text-[22px] font-bold" style="color: #864E41;">29,95 €</span>
+                        <span class="text-lg line-through" style="color: #999;">41,95 €</span>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="mt-5 space-y-3">
+                        <p class="text-base leading-relaxed" style="color: #4B5563;">
+                            Dein digitaler Ratgeber im PDF-Format, der dir als Mama zeigt, wie du deinem Kind (3–9 Jahre) im Alltag hilfst, mit starken Gefühlen wie Wut, Frustration und Überforderung umzugehen.
+                        </p>
+                        <p class="text-base leading-relaxed" style="color: #4B5563;">
+                            Mit verständlichen Erklärungen und wortgenauen Beispielsätzen, die du sofort in echten Situationen einsetzen kannst – sofort nach dem Kauf verfügbar, auf allen Geräten nutzbar oder zum Ausdrucken.
+                        </p>
+                    </div>
+
+                    <!-- Benefits Intro -->
+                    <p class="mt-5 text-[15px]" style="color: #6B7280;">Das erwartet dich im Guide:</p>
+
+                    <!-- Benefits List -->
+                    <div class="mt-4 space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex-shrink-0 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="#864E41" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                            </div>
+                            <p class="text-[15px]" style="color: #374151;"><span class="font-semibold">Wortgenaue Beispielsätze</span> für Wutanfälle & emotionale Überforderung</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex-shrink-0 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="#864E41" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                            </div>
+                            <p class="text-[15px]" style="color: #374151;"><span class="font-semibold">Montessori-basierte Methoden</span> – verständlich erklärt für den Alltag</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex-shrink-0 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="#864E41" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            </div>
+                            <p class="text-[15px]" style="color: #374151;"><span class="font-semibold">Sofort einsetzbar</span> – keine langen Theorieblöcke, direkt anwendbar</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex-shrink-0 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="#864E41" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <p class="text-[15px]" style="color: #374151;"><span class="font-semibold">Mehr Verbindung statt Machtkämpfe</span> – für einen ruhigeren Familienalltag</p>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <a href="https://www.happy-little-hearts.de/checkouts/cn/hWN9m4ABPl4IRzg0YIczAeCx/de-de?_r=AQAB8TNp25E8y_ZOyyiMaEcNdBIhaDkxuEYCzkpewb2zVfU&preview_theme_id=189695951181" class="hidden lg:inline-block mt-8 w-full text-center rounded-full py-4 px-8 uppercase font-semibold tracking-wider text-base transition-all duration-200 hover:opacity-90" style="background-color: #856A47; color: #FFFFFF;">
+                        Jetzt kaufen
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Sticky CTA -->
+        <div class="lg:hidden fixed bottom-0 left-0 right-0 z-50 px-4 py-3" style="background-color: #F7F3EF;">
+            <a href="https://www.happy-little-hearts.de/checkouts/cn/hWN9m4ABPl4IRzg0YIczAeCx/de-de?_r=AQAB8TNp25E8y_ZOyyiMaEcNdBIhaDkxuEYCzkpewb2zVfU&preview_theme_id=189695951181" class="block w-full text-center rounded-full py-4 px-8 uppercase font-semibold tracking-wider text-base transition-all duration-200" style="background-color: #856A47; color: #FFFFFF;">
+                Jetzt kaufen
+            </a>
+        </div>
+        <div class="lg:hidden h-20"></div>
+    </section>
+
+    <!-- SECTION 2: Step by Step -->
+    <section class="w-full bg-white">
+        <div class="max-w-[1400px] mx-auto py-12 px-5 lg:py-20 lg:px-10">
+            <!-- Header -->
+            <div class="text-center">
+                <p class="text-sm lg:text-base font-normal tracking-wide mb-2" style="color: #856A47;">So funktioniert's</p>
+                <h2 class="font-bold text-4xl lg:text-[64px] leading-tight mb-8 lg:mb-12" style="color: #864E41; font-family: 'Playfair Display', serif; font-weight: 400;">
+                    Schritt für Schritt
+                </h2>
+            </div>
+
+            <!-- 3-Column Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-4">
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-full aspect-[3/4] overflow-hidden">
+                        <img src="https://nyrslifytgbluamxpqzq.supabase.co/storage/v1/object/public/website-images/happy-little-hearts/step_1_image_1777838054571.png" alt="Schritt 1 - Guide herunterladen" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-4xl lg:text-5xl mt-6 mb-3" style="color: #856A47; font-family: 'Playfair Display', serif;">1</span>
+                    <p class="text-[15px] lg:text-base leading-relaxed max-w-[360px] mx-auto" style="color: #4A4A4A;">
+                        Lade deinen Montessori Emotions Guide sofort nach dem Kauf herunter – auf Handy, Tablet oder zum Ausdrucken.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-full aspect-[3/4] overflow-hidden">
+                        <img src="https://nyrslifytgbluamxpqzq.supabase.co/storage/v1/object/public/website-images/happy-little-hearts/step_2_image_1777838054571.png" alt="Schritt 2 - Beispielsätze lernen" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-4xl lg:text-5xl mt-6 mb-3" style="color: #856A47; font-family: 'Playfair Display', serif;">2</span>
+                    <p class="text-[15px] lg:text-base leading-relaxed max-w-[360px] mx-auto" style="color: #4A4A4A;">
+                        Lies die wortgenauen Beispielsätze und Erklärungen durch – sie sind sofort verständlich und direkt anwendbar.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-full aspect-[3/4] overflow-hidden">
+                        <img src="https://nyrslifytgbluamxpqzq.supabase.co/storage/v1/object/public/website-images/happy-little-hearts/step_3_image_1777838054571.png" alt="Schritt 3 - Im Alltag anwenden" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-4xl lg:text-5xl mt-6 mb-3" style="color: #856A47; font-family: 'Playfair Display', serif;">3</span>
+                    <p class="text-[15px] lg:text-base leading-relaxed max-w-[360px] mx-auto" style="color: #4A4A4A;">
+                        Nutze die Methoden bei Wutanfällen, Tränen oder Konflikten – und erlebe, wie sich euer Alltag verändert.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="text-center mt-10 lg:mt-12">
+                <a href="https://www.happy-little-hearts.de/checkouts/cn/hWN9m4ABPl4IRzg0YIczAeCx/de-de?_r=AQAB8TNp25E8y_ZOyyiMaEcNdBIhaDkxuEYCzkpewb2zVfU&preview_theme_id=189695951181" class="inline-flex items-center gap-2.5 px-8 py-3.5 text-sm uppercase tracking-[1.5px] font-medium cursor-pointer transition-colors duration-300" style="background-color: #E2D7C9; color: #864E41;">
+                    JETZT KAUFEN
+                    <span class="text-lg">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: FAQ -->
+    <section class="w-full" style="background-color: #F7F3EF;">
+        <div class="max-w-[1200px] mx-auto py-16 px-4 lg:py-20 lg:px-10">
+            <!-- Heading -->
+            <h2 class="text-center text-[28px] md:text-4xl lg:text-5xl font-bold mb-10 lg:mb-12" style="color: #864E41;">
+                Häufig gestellte Fragen
+            </h2>
+
+            <!-- Accordion -->
+            <div class="space-y-4 lg:space-y-5" id="faq-accordion">
+                <!-- Item 1 -->
+                <div class="faq-item">
+                    <button onclick="toggleFAQ(this)" class="w-full flex items-center justify-between px-6 lg:px-8 h-[55px] md:h-[60px] lg:h-[68px] rounded-xl transition-colors duration-200 cursor-pointer" style="background-color: #856A47;" aria-expanded="false">
+                        <span class="font-bold text-sm md:text-base lg:text-lg text-white text-left">Für welches Alter ist der Guide geeignet?</span>
+                        <span class="accordion-chevron text-white text-2xl lg:text-3xl flex-shrink-0 ml-4">›</span>
+                    </button>
+                    <div class="accordion-answer bg-white px-6 lg:px-8 rounded-b-xl">
+                        <p class="py-5 text-base leading-relaxed" style="color: #333333;">
+                            Der Montessori Emotions Guide ist speziell für Eltern von Kindern im Alter von 3 bis 9 Jahren entwickelt. In diesem Alter lernen Kinder, ihre Emotionen zu verstehen und auszudrücken. Die Beispielsätze und Methoden sind auf diese Entwicklungsphase abgestimmt und helfen dir, dein Kind altersgerecht zu begleiten.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="faq-item">
+                    <button onclick="toggleFAQ(this)" class="w-full flex items-center justify-between px-6 lg:px-8 h-[55px] md:h-[60px] lg:h-[68px] rounded-xl transition-colors duration-200 cursor-pointer" style="background-color: #856A47;" aria-expanded="false">
+                        <span class="font-bold text-sm md:text-base lg:text-lg text-white text-left">Wie erhalte ich den Guide nach dem Kauf?</span>
+                        <span class="accordion-chevron text-white text-2xl lg:text-3xl flex-shrink-0 ml-4">›</span>
+                    </button>
+                    <div class="accordion-answer bg-white px-6 lg:px-8 rounded-b-xl">
+                        <p class="py-5 text-base leading-relaxed" style="color: #333333;">
+                            Direkt nach dem Kauf erhältst du den Guide als digitalen PDF-Download. Du kannst ihn sofort auf deinem Handy, Tablet oder Computer öffnen – oder einfach ausdrucken und griffbereit in der Küche oder im Wohnzimmer aufbewahren. Kein Warten, keine Versandkosten.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="faq-item">
+                    <button onclick="toggleFAQ(this)" class="w-full flex items-center justify-between px-6 lg:px-8 h-[55px] md:h-[60px] lg:h-[68px] rounded-xl transition-colors duration-200 cursor-pointer" style="background-color: #856A47;" aria-expanded="false">
+                        <span class="font-bold text-sm md:text-base lg:text-lg text-white text-left">Brauche ich Vorkenntnisse über Montessori?</span>
+                        <span class="accordion-chevron text-white text-2xl lg:text-3xl flex-shrink-0 ml-4">›</span>
+                    </button>
+                    <div class="accordion-answer bg-white px-6 lg:px-8 rounded-b-xl">
+                        <p class="py-5 text-base leading-relaxed" style="color: #333333;">
+                            Nein, überhaupt nicht! Der Guide ist so geschrieben, dass du keine Vorkenntnisse brauchst. Alles wird verständlich erklärt, mit konkreten Beispielsätzen, die du wortwörtlich in Alltagssituationen verwenden kannst. Egal ob beim Wutanfall im Supermarkt oder beim Streit mit Geschwistern – du weißt sofort, was du sagen kannst.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="faq-item">
+                    <button onclick="toggleFAQ(this)" class="w-full flex items-center justify-between px-6 lg:px-8 h-[55px] md:h-[60px] lg:h-[68px] rounded-xl transition-colors duration-200 cursor-pointer" style="background-color: #856A47;" aria-expanded="false">
+                        <span class="font-bold text-sm md:text-base lg:text-lg text-white text-left">Funktionieren die Methoden wirklich im Alltag?</span>
+                        <span class="accordion-chevron text-white text-2xl lg:text-3xl flex-shrink-0 ml-4">›</span>
+                    </button>
+                    <div class="accordion-answer bg-white px-6 lg:px-8 rounded-b-xl">
+                        <p class="py-5 text-base leading-relaxed" style="color: #333333;">
+                            Ja! Der Guide basiert auf bewährten Montessori-Prinzipien und wurde speziell für den echten Familienalltag entwickelt. Über 1.200 Mamas nutzen bereits den Guide und berichten von weniger Wutanfällen, mehr Verbindung und einem ruhigeren Miteinander. Die Sätze sind so formuliert, dass du sie sofort einsetzen kannst – ohne erst ein ganzes Buch lesen zu müssen.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Benefits -->
+    <section class="w-full bg-white">
+        <div class="max-w-[1400px] mx-auto py-8 px-5 lg:py-[60px] lg:px-[80px]">
+            <div class="flex flex-col lg:flex-row gap-10 lg:gap-16 items-stretch">
+                <!-- Left Column -->
+                <div class="lg:w-[55%]">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-10 lg:mb-12" style="color: #864E41;">
+                        Vorteile für euren Familienalltag
+                    </h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        <!-- Benefit 1 -->
+                        <div>
+                            <div class="mb-4">
+                                <svg class="w-12 h-12" fill="none" stroke="#856A47" stroke-width="1.5" viewBox="0 0 48 48">
+                                    <circle cx="24" cy="24" r="20" stroke-opacity="0.3"/>
+                                    <path d="M24 12c-4 0-8 4-8 10s8 14 8 14 8-8 8-14-4-10-8-10z" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M20 22c2-2 6-2 8 0" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: #864E41;">Emotionale Sicherheit</h3>
+                            <p class="text-base leading-relaxed" style="color: #333333;">Dein Kind lernt, seine Gefühle zu benennen und einzuordnen – und fühlt sich dabei verstanden und geborgen.</p>
+                        </div>
+
+                        <!-- Benefit 2 -->
+                        <div>
+                            <div class="mb-4">
+                                <svg class="w-12 h-12" fill="none" stroke="#856A47" stroke-width="1.5" viewBox="0 0 48 48">
+                                    <circle cx="16" cy="20" r="4"/>
+                                    <circle cx="32" cy="20" r="4"/>
+                                    <circle cx="24" cy="32" r="4"/>
+                                    <line x1="18.5" y1="22.5" x2="21.5" y2="29.5"/>
+                                    <line x1="29.5" y1="22.5" x2="26.5" y2="29.5"/>
+                                    <line x1="20" y1="20" x2="28" y2="20"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: #864E41;">Weniger Wutanfälle</h3>
+                            <p class="text-base leading-relaxed" style="color: #333333;">Durch die richtigen Worte zur richtigen Zeit werden Konflikte entschärft, bevor sie eskalieren – nachweisbar wirksam.</p>
+                        </div>
+
+                        <!-- Benefit 3 -->
+                        <div>
+                            <div class="mb-4">
+                                <svg class="w-12 h-12" fill="none" stroke="#856A47" stroke-width="1.5" viewBox="0 0 48 48">
+                                    <path d="M10 18h28M10 24h28M10 30h28M10 36h28" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: #864E41;">Sofort anwendbar</h3>
+                            <p class="text-base leading-relaxed" style="color: #333333;">Keine langen Theoriekapitel – wortgenaue Sätze und klare Anleitungen, die du direkt in der nächsten Situation einsetzen kannst.</p>
+                        </div>
+
+                        <!-- Benefit 4 -->
+                        <div>
+                            <div class="mb-4">
+                                <svg class="w-12 h-12" fill="none" stroke="#856A47" stroke-width="1.5" viewBox="0 0 48 48">
+                                    <path d="M16 12a12 12 0 0116 0" stroke-linecap="round"/>
+                                    <path d="M32 36a12 12 0 01-16 0" stroke-linecap="round"/>
+                                    <path d="M30 14l2-2 2 2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M18 34l-2 2-2-2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: #864E41;">Mehr Verbindung</h3>
+                            <p class="text-base leading-relaxed" style="color: #333333;">Statt Machtkämpfe erlebst du echte Nähe und Verständnis – dein Kind öffnet sich, weil es sich sicher fühlt.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Image -->
+                <div class="lg:w-[45%]">
+                    <div class="h-full min-h-[350px] lg:min-h-[500px] rounded-2xl overflow-hidden">
+                        <img src="https://nyrslifytgbluamxpqzq.supabase.co/storage/v1/object/public/website-images/happy-little-hearts/benefits-lifestyle_1777838054571.png" alt="Mama und Kind gehen Hand in Hand" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Testimonials -->
+    <section class="w-full" style="background-color: #F7F3EF;">
+        <div class="max-w-[1200px] mx-auto py-10 px-5 lg:py-20 lg:px-6">
+            <!-- Heading -->
+            <h2 class="text-center text-[28px] lg:text-[40px] font-bold mb-12" style="color: #864E41;">
+                Das sagen andere Mamas
+            </h2>
+
+            <!-- Carousel Container -->
+            <div class="relative overflow-hidden">
+                <div class="testimonial-track flex transition-transform duration-400" id="testimonialTrack">
+                    <!-- Card 1 -->
+                    <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+                        <div class="border-2 border-black bg-white px-8 py-10 text-center flex flex-col items-center h-full">
+                            <div class="flex gap-1 mb-5">
+                                <span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span>
+                            </div>
+                            <p class="text-base lg:text-lg leading-relaxed mb-6 flex-1" style="color: #000000;">
+                                „Seitdem ich den Guide nutze, kann mein Sohn (5) seine Wut viel besser ausdrücken. Gestern hat er zum ersten Mal gesagt: ‚Mama, ich bin gerade so wütend!' – statt zu schreien. Ich hätte nie gedacht, dass das so schnell geht."
+                            </p>
+                            <p class="font-bold text-base mb-1" style="color: #000000;">Laura M.</p>
+                            <p class="text-sm font-normal" style="color: #666666;">Mama von 2 Kindern (3 & 5)</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+                        <div class="border-2 border-black bg-white px-8 py-10 text-center flex flex-col items-center h-full">
+                            <div class="flex gap-1 mb-5">
+                                <span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span>
+                            </div>
+                            <p class="text-base lg:text-lg leading-relaxed mb-6 flex-1" style="color: #000000;">
+                                „Ich habe so viele Erziehungsratgeber gelesen – aber keiner hat mir konkrete Sätze gegeben, die ich einfach sagen kann. Dieser Guide ist anders. Endlich fühle ich mich sicher in schwierigen Momenten."
+                            </p>
+                            <p class="font-bold text-base mb-1" style="color: #000000;">Sarah K.</p>
+                            <p class="text-sm font-normal" style="color: #666666;">Mama eines Sohnes (7)</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+                        <div class="border-2 border-black bg-white px-8 py-10 text-center flex flex-col items-center h-full">
+                            <div class="flex gap-1 mb-5">
+                                <span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span>
+                            </div>
+                            <p class="text-base lg:text-lg leading-relaxed mb-6 flex-1" style="color: #000000;">
+                                „Plötzlich hat meine Tochter angefangen, über ihre Gefühle zu reden. Wir haben jetzt viel weniger Konflikte und mehr echte Verbindung. Das Beste: Ich muss nicht mehr schreien. Danke, danke, danke!"
+                            </p>
+                            <p class="font-bold text-base mb-1" style="color: #000000;">Julia R.</p>
+                            <p class="text-sm font-normal" style="color: #666666;">Mama einer Tochter (4)</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+                        <div class="border-2 border-black bg-white px-8 py-10 text-center flex flex-col items-center h-full">
+                            <div class="flex gap-1 mb-5">
+                                <span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span>
+                            </div>
+                            <p class="text-base lg:text-lg leading-relaxed mb-6 flex-1" style="color: #000000;">
+                                „Ich war so unsicher, ob ich es als Mama richtig mache. Dieser Guide hat mir das Vertrauen gegeben, das ich gebraucht habe. Mein Kind (6) ist merklich ruhiger geworden – und ich auch."
+                            </p>
+                            <p class="font-bold text-base mb-1" style="color: #000000;">Anna B.</p>
+                            <p class="text-sm font-normal" style="color: #666666;">Mama von 3 Kindern</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+                        <div class="border-2 border-black bg-white px-8 py-10 text-center flex flex-col items-center h-full">
+                            <div class="flex gap-1 mb-5">
+                                <span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span>
+                            </div>
+                            <p class="text-base lg:text-lg leading-relaxed mb-6 flex-1" style="color: #000000;">
+                                „Mein Sohn hatte jeden Abend einen Meltdown. Nach nur einer Woche mit dem Guide sind die Abende so viel entspannter. Die Sätze funktionieren wirklich – mein Mann ist auch begeistert!"
+                            </p>
+                            <p class="font-bold text-base mb-1" style="color: #000000;">Melissa T.</p>
+                            <p class="text-sm font-normal" style="color: #666666;">Mama eines Sohnes (8)</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+                        <div class="border-2 border-black bg-white px-8 py-10 text-center flex flex-col items-center h-full">
+                            <div class="flex gap-1 mb-5">
+                                <span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span><span class="text-xl" style="color: #000;">★</span>
+                            </div>
+                            <p class="text-base lg:text-lg leading-relaxed mb-6 flex-1" style="color: #000000;">
+                                „Ich habe den Guide meiner Schwester empfohlen – und sie ist genauso begeistert wie ich. Endlich konkrete Hilfe statt allgemeiner Tipps. Das hätte ich gern schon viel früher gehabt!"
+                            </p>
+                            <p class="font-bold text-base mb-1" style="color: #000000;">Christina W.</p>
+                            <p class="text-sm font-normal" style="color: #666666;">Mama einer Tochter (6)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button onclick="slideTestimonials(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 w-10 h-10 bg-white border-2 border-black flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors z-10" aria-label="Zurück">
+                    <svg class="w-5 h-5" fill="none" stroke="#000" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <button onclick="slideTestimonials(1)" class="absolute right-0 top-1/2 -translate-y-1/2 w-10 h-10 bg-white border-2 border-black flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors z-10" aria-label="Weiter">
+                    <svg class="w-5 h-5" fill="none" stroke="#000" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="flex justify-center gap-2 mt-10" id="testimonialDots">
+                <span class="w-[10px] h-[10px] rounded-full" style="background-color: #000000;"></span>
+                <span class="w-[10px] h-[10px] rounded-full" style="background-color: #CCCCCC;"></span>
+                <span class="w-[10px] h-[10px] rounded-full" style="background-color: #CCCCCC;"></span>
+                <span class="w-[10px] h-[10px] rounded-full" style="background-color: #CCCCCC;"></span>
+                <span class="w-[10px] h-[10px] rounded-full" style="background-color: #CCCCCC;"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Comparison Table -->
+    <section class="w-full" style="background-color: #0a0a0a;">
+        <div class="max-w-[1200px] mx-auto py-12 px-4 lg:py-24 lg:px-6">
+            <!-- Heading -->
+            <h2 class="text-center text-[28px] lg:text-[40px] font-bold mb-14 text-white" style="color: #FFFFFF;">
+                Der Unterschied, den du spüren wirst
+            </h2>
+
+            <!-- Two Column Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+                <!-- Left Card - Without -->
+                <div class="rounded-2xl p-6 lg:p-10" style="background-color: #1a1a1a; border: 1px solid #2a2a2a;">
+                    <div class="flex items-center gap-3 mb-8">
+                        <span class="text-2xl">❌</span>
+                        <h3 class="font-semibold text-xl lg:text-[22px]" style="color: #FF6B6B;">Ohne den Emotions Guide</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#FF6B6B" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                            <p class="text-base" style="color: #A0A0A0;">Du weißt bei Wutanfällen nicht, was du sagen sollst – und reagierst impulsiv</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#FF6B6B" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                            <p class="text-base" style="color: #A0A0A0;">Dein Kind kann seine Gefühle nicht benennen und fühlt sich allein</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#FF6B6B" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                            <p class="text-base" style="color: #A0A0A0;">Ständige Machtkämpfe und Konflikte bestimmen den Alltag</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#FF6B6B" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                            <p class="text-base" style="color: #A0A0A0;">Du schreist, obwohl du es nicht willst – und fühlst dich danach schuldig</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#FF6B6B" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                            <p class="text-base" style="color: #A0A0A0;">Du liest viele Ratgeber, aber keiner gibt dir konkrete, sofort nutzbare Sätze</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#FF6B6B" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                            <p class="text-base" style="color: #A0A0A0;">Du zweifelst ständig, ob du als Mama das Richtige tust</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Card - With -->
+                <div class="rounded-2xl p-6 lg:p-10" style="background-color: #0B2A1A; border: 1px solid #1A3D2A; box-shadow: 0 0 40px rgba(0,255,100,0.05);">
+                    <div class="flex items-center gap-3 mb-8">
+                        <span class="text-2xl">✅</span>
+                        <h3 class="font-semibold text-xl lg:text-[22px]" style="color: #4ADE80;">Mit dem Emotions Guide</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#4ADE80" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <p class="text-base" style="color: #E0E0E0;">Du hast wortgenaue Sätze parat – und bleibst auch in schwierigen Momenten ruhig</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#4ADE80" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <p class="text-base" style="color: #E0E0E0;">Dein Kind lernt, seine Gefühle zu benennen und sich verstanden zu fühlen</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#4ADE80" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <p class="text-base" style="color: #E0E0E0;">Mehr Verbindung und echte Nähe statt tägliche Machtkämpfe</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#4ADE80" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <p class="text-base" style="color: #E0E0E0;">Du reagierst bewusst statt impulsiv – und fühlst dich sicher in deiner Rolle</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#4ADE80" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <p class="text-base" style="color: #E0E0E0;">Montessori-basierte Methoden, die sofort im Alltag funktionieren</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="#4ADE80" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <p class="text-base" style="color: #E0E0E0;">Du wirst zur Mama, die du sein möchtest – liebevoll, geduldig und präsent</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // FAQ Accordion
+        function toggleFAQ(button) {
+            const faqItem = button.parentElement;
+            const answer = faqItem.querySelector('.accordion-answer');
+            const chevron = button.querySelector('.accordion-chevron');
+            const isOpen = button.getAttribute('aria-expanded') === 'true';
+
+            // Close all others
+            document.querySelectorAll('.faq-item').forEach(function(item) {
+                const otherAnswer = item.querySelector('.accordion-answer');
+                const otherChevron = item.querySelector('.accordion-chevron');
+                const otherButton = item.querySelector('button');
+                if (item !== faqItem) {
+                    otherAnswer.style.maxHeight = '0px';
+                    otherChevron.classList.remove('rotated');
+                    otherButton.setAttribute('aria-expanded', 'false');
+                    otherButton.classList.add('rounded-xl');
+                    otherButton.classList.remove('rounded-t-xl');
+                }
+            });
+
+            if (isOpen) {
+                answer.style.maxHeight = '0px';
+                chevron.classList.remove('rotated');
+                button.setAttribute('aria-expanded', 'false');
+                button.classList.remove('rounded-t-xl');
+                button.classList.add('rounded-xl');
+            } else {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                chevron.classList.add('rotated');
+                button.setAttribute('aria-expanded', 'true');
+                button.classList.remove('rounded-xl');
+                button.classList.add('rounded-t-xl');
+            }
+        }
+
+        // Testimonials Carousel
+        let currentSlide = 0;
+        const track = document.getElementById('testimonialTrack');
+        const dots = document.getElementById('testimonialDots').children;
+
+        function getVisibleCards() {
+            if (window.innerWidth >= 1024) return 3;
+            if (window.innerWidth >= 768) return 2;
+            return 1;
+        }
+
+        function getTotalSlides() {
+            return 6 - getVisibleCards();
+        }
+
+        function updateCarousel() {
+            const visibleCards = getVisibleCards();
+            const cardWidth = 100 / visibleCards;
+            const offset = currentSlide * cardWidth;
+            track.style.transform = 'translateX(-' + offset + '%)';
+
+            // Update dots
+            const totalPages = Math.ceil(6 / visibleCards);
+            for (let i = 0; i < dots.length; i++) {
+                if (i < totalPages) {
+                    dots[i].style.display = 'block';
+                    dots[i].style.backgroundColor = i === Math.floor(currentSlide / (visibleCards === 1 ? 1 : 1)) ? '#000000' : '#CCCCCC';
+                } else {
+                    dots[i].style.display = 'none';
+                }
+            }
+
+            // Simpler dot update
+            for (let i = 0; i < dots.length; i++) {
+                dots[i].style.backgroundColor = i === currentSlide ? '#000000' : '#CCCCCC';
+                dots[i].style.display = i <= getTotalSlides() ? 'block' : 'none';
+            }
+        }
+
+        function slideTestimonials(direction) {
+            const maxSlide = getTotalSlides();
+            currentSlide += direction;
+            if (currentSlide < 0) currentSlide = maxSlide;
+            if (currentSlide > maxSlide) currentSlide = 0;
+            updateCarousel();
+        }
+
+        window.addEventListener('resize', function() {
+            if (currentSlide > getTotalSlides()) currentSlide = getTotalSlides();
+            updateCarousel();
+        });
+
+        updateCarousel();
+    </script>
+</body>
+</html>
